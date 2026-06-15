@@ -1,0 +1,10 @@
+
+package:
+  name: simple_xip
+  authors: ["mchurisin <saheksem@yandex.ru>"]
+
+dependencies:
+  obi: { git: "https://github.com/pulp-platform/obi.git", rev: main }
+
+workspace:
+  checkout_dir: src/ip/bender
